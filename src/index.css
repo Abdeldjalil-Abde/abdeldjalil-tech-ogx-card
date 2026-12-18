@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-mist font-body text-ink antialiased; }
+  :focus-visible { outline: 2px solid #1F7BFF; outline-offset: 3px; }
+}
+
+/* A short bright segment travelling along each circuit trace (path uses pathLength="100") */
+.pulse { stroke-dasharray: 8 192; animation: pulse var(--d, 6s) linear var(--delay, 0s) infinite; }
+@keyframes pulse { from { stroke-dashoffset: 8; } to { stroke-dashoffset: -100; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .pulse { animation: none; opacity: 0; }
+}
