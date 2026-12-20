@@ -32,7 +32,7 @@ export default function QRSection({ config }) {
             style={{ width: 176, height: 176 }} aria-label="QR code for this business card"
           />
         </div>
-        <div className="min-w-0 text-center sm:text-left">
+        <div className="w-full min-w-0 text-center sm:text-left">
           <h2 className="font-display text-2xl font-semibold tracking-tight sm:text-3xl">Share this card</h2>
           <p className="mt-2 text-ink/70">Scan the code to open this page, or send the link to someone.</p>
           <p className="mt-3 truncate text-sm text-ink/50">{url}</p>

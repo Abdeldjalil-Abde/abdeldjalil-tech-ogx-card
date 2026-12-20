@@ -14,8 +14,8 @@ export default function LinksSection({ items }) {
           Tap a button. On a phone it opens the app, or the website if the app isn't installed.
         </motion.p>
         <motion.div variants={rise} className="mt-8"><PortfolioCard item={portfolio} /></motion.div>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {rest.map((item) => <motion.div key={item.id} variants={rise}><LinkCard item={item} /></motion.div>)}
+        <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+          {rest.map((item) => <motion.div key={item.id} variants={rise} className="min-w-0"><LinkCard item={item} /></motion.div>)}
         </div>
       </motion.div>
     </section>

@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 @layer base {
-  html { scroll-behavior: smooth; }
-  body { @apply bg-mist font-body text-ink antialiased; }
+  html { scroll-behavior: smooth; overflow-x: clip; }
+  body { @apply min-w-0 max-w-full overflow-x-clip bg-mist font-body text-ink antialiased; }
   :focus-visible { outline: 2px solid #1F7BFF; outline-offset: 3px; }
 }
 

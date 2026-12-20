@@ -26,7 +26,7 @@ function makeTraces(w, h, rows, reach, seed) {
 
 function Field({ w, h, traces, className }) {
   return (
-    <svg aria-hidden className={`absolute inset-0 h-full w-full ${className}`} viewBox={`0 0 ${w} ${h}`} preserveAspectRatio="xMidYMid slice" fill="none">
+    <svg aria-hidden className={`pointer-events-none absolute inset-0 h-full w-full ${className}`} viewBox={`0 0 ${w} ${h}`} preserveAspectRatio="xMidYMid slice" fill="none">
       {traces.map((t, i) => (
         <g key={i}>
           <path d={t.d} stroke="#1F7BFF" strokeOpacity=".35" strokeWidth="2" />

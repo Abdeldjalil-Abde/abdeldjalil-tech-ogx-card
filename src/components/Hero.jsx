@@ -8,7 +8,7 @@ export default function Hero({ config }) {
       <div aria-hidden className="absolute inset-0 -z-10 bg-[radial-gradient(60%_50%_at_50%_32%,rgba(31,123,255,.38),transparent_70%)]" />
       <CircuitBackground />
 
-      <div className="mx-auto flex min-h-[88svh] max-w-3xl flex-col items-center justify-center px-6 pb-28 pt-16 text-center">
+      <div className="relative z-10 mx-auto flex min-h-[88svh] max-w-3xl flex-col items-center justify-center px-6 pb-28 pt-16 text-center">
         <motion.div initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.8, ease: "easeOut" }} className="relative">
           <span aria-hidden className="absolute -inset-10 rounded-full bg-electric/30 blur-3xl" />
           <span aria-hidden className="absolute -inset-5 rounded-full border border-dashed border-neon/40 motion-safe:animate-[spin_40s_linear_infinite]" />
@@ -19,7 +19,7 @@ export default function Hero({ config }) {
         </motion.div>
 
         <motion.div initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.25 }}>
-          <h1 className="mt-10 font-display text-4xl font-semibold tracking-tight sm:text-5xl">{config.name}</h1>
+          <h1 className="mt-10 break-words font-display text-[clamp(1.875rem,8vw,3rem)] font-semibold tracking-tight">{config.name}</h1>
           <p className="mt-2 font-display text-lg text-neon sm:text-xl">{config.brand}</p>
           <p className="mx-auto mt-4 max-w-md text-base text-white/70">{config.role} {config.tagline}</p>
           <a
@@ -31,7 +31,7 @@ export default function Hero({ config }) {
         </motion.div>
       </div>
 
-      <svg aria-hidden className="absolute bottom-0 left-0 h-14 w-full text-mist sm:h-20" viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <svg aria-hidden className="pointer-events-none absolute bottom-0 left-0 h-14 w-full text-mist sm:h-20" viewBox="0 0 1440 80" preserveAspectRatio="none">
         <path fill="currentColor" d="M0 80V40C240 0 480 0 720 24s480 40 720 0v56z" />
       </svg>
     </header>
